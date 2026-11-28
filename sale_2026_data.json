@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "28/11/2026 15:13",
+  "lastUpdated": "29/11/2026 03:13",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -898,7 +898,14 @@
       {"Mã":"ALMỞ23102600","Ngày bán":"25/11/2026","Sản phẩm":"Alessi Anna G","Giá nhập":2193864,"Giá bán":2700000,"Lãi":506136},
       {"Mã":"RAĐỒ12112600","Ngày bán":"25/11/2026","Sản phẩm":"Charlers Eames House Of Cards","Giá nhập":948439,"Giá bán":900000,"Lãi":-48439},
       {"Mã":"JNCH06052600","Ngày bán":"27/11/2026","Sản phẩm":"Jnbyhome Home Compact Fluffy Blanket Towel","Giá nhập":419362,"Giá bán":600000,"Lãi":180638},
-      {"Mã":"DOBÌ04112600","Ngày bán":"28/11/2026","Sản phẩm":"Doiy Good Morning Vase Moka","Giá nhập":304260,"Giá bán":500000,"Lãi":195740}
+      {"Mã":"DOBÌ04112600","Ngày bán":"28/11/2026","Sản phẩm":"Doiy Good Morning Vase Moka","Giá nhập":304260,"Giá bán":500000,"Lãi":195740},
+      {"Mã":"GABỘ17112600","Ngày bán":"29/11/2026","Sản phẩm":"Gallery A.P.J. Picasso Original Art Trump","Giá nhập":281203,"Giá bán":420000,"Lãi":138797},
+      {"Mã":"FRCỜ10112600","Ngày bán":"29/11/2026","Sản phẩm":"Friendly Games Scooby-Doo Chess","Giá nhập":744140,"Giá bán":1370000,"Lãi":625860},
+      {"Mã":"JAĐÈ17112600","Ngày bán":"29/11/2026","Sản phẩm":"Janpim Lever Light","Giá nhập":174165,"Giá bán":330000,"Lãi":155835},
+      {"Mã":"EXCỜ12112600","Ngày bán":"29/11/2026","Sản phẩm":"Exochess 3D Terrain Chess Board","Giá nhập":351190,"Giá bán":950000,"Lãi":598810},
+      {"Mã":"MOBỘ17112600","Ngày bán":"29/11/2026","Sản phẩm":"Moma Museum In The City Playing Cards","Giá nhập":138103,"Giá bán":230000,"Lãi":91897},
+      {"Mã":"IKĐÈ17112601","Ngày bán":"29/11/2026","Sản phẩm":"Ikea Espressivo","Giá nhập":444565,"Giá bán":800000,"Lãi":355435},
+      {"Mã":"MOÔ17112602","Ngày bán":"29/11/2026","Sản phẩm":"Moma Sky","Giá nhập":281490,"Giá bán":840000,"Lãi":558510}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
@@ -2120,7 +2127,8 @@
       {"Mã":"LC-1197-211126","Ngày bán":"28/11/2026","Sản phẩm":"LC-1197-211126","Giá nhập":947507,"Giá bán":1200000,"Lãi":252493},
       {"Mã":"LC-2691-211126","Ngày bán":"28/11/2026","Sản phẩm":"LC-2691-211126","Giá nhập":1166303,"Giá bán":1600000,"Lãi":433697},
       {"Mã":"LC-6070-211126","Ngày bán":"28/11/2026","Sản phẩm":"LC-6070-211126","Giá nhập":1540866,"Giá bán":1750000,"Lãi":209134},
-      {"Mã":"LC-7109-211126","Ngày bán":"28/11/2026","Sản phẩm":"LC-7109-211126","Giá nhập":965291,"Giá bán":1400000,"Lãi":434709}
+      {"Mã":"LC-7109-211126","Ngày bán":"28/11/2026","Sản phẩm":"LC-7109-211126","Giá nhập":965291,"Giá bán":1400000,"Lãi":434709},
+      {"Mã":"LC-9690-211126","Ngày bán":"29/11/2026","Sản phẩm":"LC-9690-211126","Giá nhập":967459,"Giá bán":1380000,"Lãi":412541}
     ]
   }
 }
