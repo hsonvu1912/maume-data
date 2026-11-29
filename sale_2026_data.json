@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29/11/2026 03:13",
+  "lastUpdated": "29/11/2026 12:43",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -905,7 +905,8 @@
       {"Mã":"EXCỜ12112600","Ngày bán":"29/11/2026","Sản phẩm":"Exochess 3D Terrain Chess Board","Giá nhập":351190,"Giá bán":950000,"Lãi":598810},
       {"Mã":"MOBỘ17112600","Ngày bán":"29/11/2026","Sản phẩm":"Moma Museum In The City Playing Cards","Giá nhập":138103,"Giá bán":230000,"Lãi":91897},
       {"Mã":"IKĐÈ17112601","Ngày bán":"29/11/2026","Sản phẩm":"Ikea Espressivo","Giá nhập":444565,"Giá bán":800000,"Lãi":355435},
-      {"Mã":"MOÔ17112602","Ngày bán":"29/11/2026","Sản phẩm":"Moma Sky","Giá nhập":281490,"Giá bán":840000,"Lãi":558510}
+      {"Mã":"MOÔ17112602","Ngày bán":"29/11/2026","Sản phẩm":"Moma Sky","Giá nhập":281490,"Giá bán":840000,"Lãi":558510},
+      {"Mã":"LABỘ17112601","Ngày bán":"29/11/2026","Sản phẩm":"Laurence King Publishing Art Genius Playing Cards","Giá nhập":281203,"Giá bán":420000,"Lãi":138797}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
