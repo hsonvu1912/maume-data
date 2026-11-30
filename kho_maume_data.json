@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29/11/2026 12:25",
+  "lastUpdated": "01/12/2026 00:25",
   "source": "Kho MauMe (Kho maume)",
   "description": "Hàng tồn kho MauMe - đầy đủ trạng thái (Còn hàng/Hết hàng/Hỏng...). Xem field 'Tình trạng' để phân biệt. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Mã là SKU cross-ref với sale.",
   "data": {
@@ -1957,7 +1957,7 @@
       {"Mã":"IKĐÈ17112602","Ngày về":"17/11/2026","Sản phẩm":"Ikea Mynning\n\nChất liệu: Nhựa, Kim loại\n\nPhân Loại: Đèn bàn\n\nTình trạng: Như ảnh, kèm bóng\n\nKích thước: 130 x 130 x 480mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":312555},
       {"Mã":"IKTH17112600","Ngày về":"17/11/2026","Sản phẩm":"Ikea Measuring Tape Mini Bag\n\nChất liệu: Vải, nhựa\n\nPhân Loại: Thước dây\n\nTình trạng: Như ảnh\n\nKích thước: Túi: 65 x 55 x 25mm\nDài dây: 1500mm\n\nGiá: 0","Tình trạng":"Hỏng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":130390},
       {"Mã":"MOÔ17112600","Ngày về":"17/11/2026","Sản phẩm":"Moma White Light by Jackson Pollock\n\nChất liệu: Nhựa, vài, kim loại\n\nPhân Loại: Ô\n\nTình trạng: Như ảnh\n\nKích thước: 1124 x 969mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":162240},
-      {"Mã":"MOÔ17112601","Ngày về":"17/11/2026","Sản phẩm":"Moma Starry Night\n\nChất liệu: Nhựa, vài, kim loại\n\nPhân Loại: Ô\n\nTình trạng: Như ảnh\n\nKích thước: 737 x 921mm\n\nGiá: 970.000","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Thành tiền":281490,"Giá bán":970000},
+      {"Mã":"MOÔ17112601","Ngày về":"17/11/2026","Sản phẩm":"Moma Starry Night\n\nChất liệu: Nhựa, vài, kim loại\n\nPhân Loại: Ô\n\nTình trạng: Như ảnh\n\nKích thước: 737 x 921mm\n\nGiá: 970.000","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Thành tiền":281490,"Giá bán":970000},
       {"Mã":"MOÔ17112602","Ngày về":"17/11/2026","Sản phẩm":"Moma Sky\n\nChất liệu: Nhựa, vài, kim loại\n\nPhân Loại: Ô\n\nTình trạng: Như ảnh\n\nKích thước: 889 x 965mm\n\nGiá: 840.000","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Thành tiền":281490,"Giá bán":840000},
       {"Mã":"RAĐỒ17112600","Ngày về":"17/11/2026","Sản phẩm":"Charlers Eames House Of Cards\n\nChất liệu: Giấy\n\nPhân Loại: Đồ chơi\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 95 x 60mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":368653},
       {"Mã":"LABỘ17112601","Ngày về":"17/11/2026","Sản phẩm":"Laurence King Publishing Art Genius Playing Cards\n\nChất liệu: Giấy\n\nPhân Loại: Bộ bài\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 95 x 60mm\n\nGiá: 420.000","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Thành tiền":281203,"Giá bán":420000},
