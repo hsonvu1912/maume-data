@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29/11/2026 14:34",
+  "lastUpdated": "01/12/2026 00:34",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1325,7 +1325,7 @@
       {"Mã":"LC-6070-211126","Ngày về":"21/11/2026","Sản phẩm":"LC-6070-211126\nđen size M bản đời mới 2 ngăn phụ cond tổng quan đẹp 9.2/10, qua sd ít, có vài lỗi used ở đáy nhìn ngoài ko rõ. KT 40 x 26 x 16 vừa laptop 13,14\nGiá: 1.750.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":1540866,"Giá bán":1750000},
       {"Mã":"LC-5082-211126","Ngày về":"21/11/2026","Sản phẩm":"LC-5082-211126\nfleurs size S quai ngắn, cond đẹp 9.2/10, qua sd nhẹ, đáy có 1 vài vết lỗi bẩn nhỏ ko đáng kể. KT 33 x 22 x 14\nGiá: 1.600.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":893568,"Giá bán":1600000},
       {"Mã":"LC-9927-211126","Ngày về":"21/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1188268},
-      {"Mã":"LC-2111-211126","Ngày về":"21/11/2026","Sản phẩm":"LC-2111-211126\nbeige size L cond tổng quan dày dặn chắc chắn sạch sẽ, còn zip bag, lót trắng nên dính bẩn dính mực xíu thôi cái này dùng lót phom là che đi hết ko sao cả. cond 8.9/10 KT 46 x 29 x 20\nGiá: 1.400.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":1006993,"Giá bán":1400000},
+      {"Mã":"LC-2111-211126","Ngày về":"21/11/2026","Sản phẩm":"LC-2111-211126\nbeige size L cond tổng quan dày dặn chắc chắn sạch sẽ, còn zip bag, lót trắng nên dính bẩn dính mực xíu thôi cái này dùng lót phom là che đi hết ko sao cả. cond 8.9/10 KT 46 x 29 x 20\nGiá: 1.400.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":1006993,"Giá bán":1400000},
       {"Mã":"LC-8330-211126","Ngày về":"21/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":2466534},
       {"Mã":"LC-7191-211126","Ngày về":"21/11/2026","Sản phẩm":"LC-7191-211126\nđen size L bản đời mới 2 ngăn phụ, cond đẹp used nhẹ chủ yếu phần dưới quai bay màu sơn thôi (lỗi cực kỳ phổ biến) đeo lên vai sẽ ko thấy gì, tổng quan 8.8/10 KT 46 x 29 x 20\nGiá: 1.550.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":993644,"Giá bán":1550000},
       {"Mã":"LC-5514-211126","Ngày về":"21/11/2026","Sản phẩm":"LC-5514-211126\nnavy size M bản đời mới 2 ngăn phụ,, cond đẹp qua sd nhẹ, bề mặt có 1-2 vết xây xát vải rất nhẹ nhìn qua ko để ý, cond 9/10 KT 40 x 26 x 16\nGiá: 1.650.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":979240,"Giá bán":1650000},
