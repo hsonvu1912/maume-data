@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "01/12/2026 11:04",
+  "lastUpdated": "01/12/2026 12:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1361,8 +1361,8 @@
       {"Mã":"CH-01-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1623600},
       {"Mã":"CH-02-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1980000},
       {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2094840},
-      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ"},
-      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ"},
+      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1980000},
+      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2497950},
       {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1302840}
     ]
   }
