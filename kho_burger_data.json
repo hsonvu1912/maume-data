@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "01/12/2026 13:04",
+  "lastUpdated": "01/12/2026 14:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1358,12 +1358,12 @@
       {"Mã":"CH-06-251126","Ngày về":"25/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2199890,"Giá bán":3700000},
       {"Mã":"CH-07-251126","Ngày về":"25/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":3191140,"Giá bán":4900000},
       {"Mã":"LC-4269-251126","Ngày về":"25/11/2026","Sản phẩm":"LC-4269-251126\nkaki dòng neo size L bản đời mới 2 ngăn phụ, tổng quan cond đẹp, bề mặt vải có các vết xây xước nhẹ chủ yếu ở đáy (ko làm thủng vải) chất lượng dòng neo siêu dày nên những vết sờn này ko ảnh hưởng việc sử dụng đâu ạ. con 8.9/10 KT 46 x 30 x 19\nGiá: 1.500.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1134320,"Giá bán":1500000},
-      {"Mã":"CH-01-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1623600},
-      {"Mã":"CH-02-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1980000},
-      {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2094840},
-      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1980000},
-      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2497950},
-      {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1302840}
+      {"Mã":"CH-01-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1642600},
+      {"Mã":"CH-02-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000},
+      {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2118840},
+      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000},
+      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2521950},
+      {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1326840}
     ],
     "Tháng 12": [
       {"Mã":"LC-5530-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":938774},
