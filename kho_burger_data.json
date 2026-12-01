@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "01/12/2026 12:34",
+  "lastUpdated": "01/12/2026 13:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1371,7 +1371,10 @@
       {"Mã":"LC-8543-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1503862},
       {"Mã":"LC-6227-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":599856},
       {"Mã":"LC-1116-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1302824},
-      {"Mã":"LC-6350-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":958839}
+      {"Mã":"LC-6350-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":958839},
+      {"Mã":"LC-7957-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1281584},
+      {"Mã":"LC-1845-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":985644},
+      {"Mã":"LC-7896-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1531351}
     ]
   }
 }
