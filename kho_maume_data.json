@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "01/12/2026 12:25",
+  "lastUpdated": "01/12/2026 16:56",
   "source": "Kho MauMe (Kho maume)",
   "description": "Hàng tồn kho MauMe - đầy đủ trạng thái (Còn hàng/Hết hàng/Hỏng...). Xem field 'Tình trạng' để phân biệt. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Mã là SKU cross-ref với sale.",
   "data": {
@@ -1984,6 +1984,14 @@
     "Tháng 12/2026": [
       {"Mã":"BABỘ01122600","Ngày về":"01/12/2026","Sản phẩm":"Balvi Crevettes Snack Fork\n\nChất liệu: Inox\n\nPhân Loại: Bộ dụng cụ ăn uống\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 22 x 80mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":486510},
       {"Mã":"BABỘ01122601","Ngày về":"01/12/2026","Sản phẩm":"Balvi Anchois Snack Fork\n\nChất liệu: Inox\n\nPhân Loại: Bộ dụng cụ ăn uống\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 22 x 80mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":506553},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":231971},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":363230},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":508750},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
+      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
       {"Mã":"23022600","Ngày về":"23/02/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
       {"Mã":"23022600","Ngày về":"23/02/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
       {"Mã":"23022600","Ngày về":"23/02/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
