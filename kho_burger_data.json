@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "02/12/2026 17:04",
+  "lastUpdated": "02/12/2026 18:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1363,14 +1363,14 @@
       {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2118840},
       {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000},
       {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2521950},
-      {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1326840}
+      {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Sản phẩm":"LC-0938-261126\nnâu choco dòng neo size M cond đẹp, cứng cáp, ít dấu vết qua sử dụng ko đáng kể cond 9.2/10 KT 37 x 25 x 14 vừa laptop 13\nGiá: 2.000.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1326840,"Giá bán":2000000}
     ],
     "Tháng 12": [
       {"Mã":"LC-5530-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":938774},
-      {"Mã":"LC-0465-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1075819},
+      {"Mã":"LC-0465-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-0465-011226\nđen size L cond tốt, qua sử dụng nhẹ, tổng quan đẹp, có ít lỗi xây xát vải nhẹ ở đáy và gần đáy. cond 8.9/10 KT 45 x 29 x 20\nGiá: 1.600.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1075819,"Giá bán":1600000},
       {"Mã":"LC-8543-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1503862},
       {"Mã":"LC-6227-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":599856},
-      {"Mã":"LC-1116-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1302824},
+      {"Mã":"LC-1116-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-1116-011226\nnavy size M nhỏ cond đẹp cứng cáp rất ít qua sử dụng cond 9.5/10 KT 35 x 24 x 14 vừa ipad\nGiá: 1.800.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1302824,"Giá bán":1800000},
       {"Mã":"LC-6350-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":958839},
       {"Mã":"LC-7957-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1281584},
       {"Mã":"LC-1845-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":985644},
