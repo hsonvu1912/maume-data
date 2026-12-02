@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "01/12/2026 12:27",
+  "lastUpdated": "02/12/2026 12:27",
   "source": "DASHBOARD 2026",
   "description": "Dashboard tổng hợp kinh doanh 2026: doanh thu, lợi nhuận, chi phí, hàng tồn, đầu tư. Giá trị tiền = VND, margin = thập phân (0.48 = 48%).",
   "data": {
@@ -7,7 +7,7 @@
     "summary": {
       "SALE": 389963000,
       "UNITS SOLD": 314,
-      "HÀNG TỒN": 277915032.2107336,
+      "HÀNG TỒN": 293187986.2107336,
       "NHẬP HÀNG": 204790707,
       "GROSS PROFIT": 125209037,
       "CASHFLOW": 140491030
@@ -599,10 +599,10 @@
       }
     },
     "hangTonRealtime": {
-      "Màu Mè": 189527120.4701905,
-      "Burger": 62568827.74054308,
+      "Màu Mè": 191325886.4701905,
+      "Burger": 76043015.74054308,
       "Áo": 25819084,
-      "Tổng": 277915032.2107336
+      "Tổng": 293187986.2107336
     },
     "danhMucDauTu": [
       {
