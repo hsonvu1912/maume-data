@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "02/12/2026 19:34",
+  "lastUpdated": "02/12/2026 20:05",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1363,7 +1363,7 @@
       {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2118840},
       {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000},
       {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2521950},
-      {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Sản phẩm":"LC-0938-261126\nnâu choco dòng neo size M cond đẹp, cứng cáp, ít dấu vết qua sử dụng ko đáng kể cond 9.2/10 KT 37 x 25 x 14 vừa laptop 13\nGiá: 2.000.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1326840,"Giá bán":2000000}
+      {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Sản phẩm":"LC-0938-261126\nnâu choco dòng neo size M cond đẹp, cứng cáp, ít dấu vết qua sử dụng ko đáng kể cond 9.2/10 KT 37 x 25 x 14 vừa laptop 13\nGiá: 2.000.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1326840,"Giá bán":2000000}
     ],
     "Tháng 12": [
       {"Mã":"LC-5530-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-5530-011226\nxanh da trời nhạt dòng green size M, cond đẹp cứng cáp qua sdung nhẹ, lót dính vài vết mực ko thành vấn đề dùng lót phom che đi là hết nha cond 9/10 KT 40 x 26 x 16 vừa lap 13,14\nGiá: 1.900.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":938774,"Giá bán":1900000},
