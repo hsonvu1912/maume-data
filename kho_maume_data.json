@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "02/12/2026 14:25",
+  "lastUpdated": "03/12/2026 11:25",
   "source": "Kho MauMe (Kho maume)",
   "description": "Hàng tồn kho MauMe - đầy đủ trạng thái (Còn hàng/Hết hàng/Hỏng...). Xem field 'Tình trạng' để phân biệt. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Mã là SKU cross-ref với sale.",
   "data": {
@@ -1985,7 +1985,7 @@
       {"Mã":"BABỘ01122600","Ngày về":"01/12/2026","Sản phẩm":"Balvi Crevettes Snack Fork\n\nChất liệu: Inox\n\nPhân Loại: Bộ dụng cụ ăn uống\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 22 x 80mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":486510},
       {"Mã":"BABỘ01122601","Ngày về":"01/12/2026","Sản phẩm":"Balvi Anchois Snack Fork\n\nChất liệu: Inox\n\nPhân Loại: Bộ dụng cụ ăn uống\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 22 x 80mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":506553},
       {"Mã":"WMĐỒ01122600","Ngày về":"01/12/2026","Sản phẩm":"Wmf Kurzzeitmesser\n\nChất liệu: Nhựa, inox\n\nPhân Loại: Đồng hồ hẹn giờ\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 87 x 70 x 55mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":231971},
-      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":363230},
+      {"Mã":"SMĐỒ01122600","Ngày về":"01/12/2026","Sản phẩm":"Smiley x Chinatown Market \n\nChất liệu: Cao su\n\nPhân Loại: Đồ chơi\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":363230},
       {"Mã":"PABÁ01122600","Ngày về":"01/12/2026","Sản phẩm":"Paladone Super Mario Set of 3 Snack Bowls\n\nChất liệu: Ceramic\n\nPhân Loại: Bát\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 70 x 80mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":508750},
       {"Mã":"IKMÓ01122600","Ngày về":"01/12/2026","Sản phẩm":"Ikea Frän Wall Hooks\n\nChất liệu: Kim loại\n\nPhân Loại: Móc treo gắn tường\n\nTình trạng: Như ảnh \n\nKích thước: 200 x 180 x 160mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
       {"Mã":"IKMÓ01122601","Ngày về":"01/12/2026","Sản phẩm":"Ikea Frän Wall Hooks\n\nChất liệu: Kim loại\n\nPhân Loại: Móc treo gắn tường\n\nTình trạng: Như ảnh \n\nKích thước: 201 x 180 x 160mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
