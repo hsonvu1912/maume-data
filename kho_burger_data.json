@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "03/12/2026 15:04",
+  "lastUpdated": "03/12/2026 17:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1379,7 +1379,17 @@
       {"Mã":"CH-02-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2091100},
       {"Mã":"CH-03-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1599200},
       {"Mã":"CH-04-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1603170},
-      {"Mã":"LC-2967-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-2967-011226\npastel pink dòng club size L cond đẹp cứng cáp, ít qua sử dụng, bề mặt có 1 vài vết bẩn nhỏ xíu xiu nhìn ngoài ko rõ. cond 9.2/10 KT 46 x 29 x 20\nGiá: 2.300.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1682570,"Giá bán":2300000}
+      {"Mã":"LC-2967-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-2967-011226\npastel pink dòng club size L cond đẹp cứng cáp, ít qua sử dụng, bề mặt có 1 vài vết bẩn nhỏ xíu xiu nhìn ngoài ko rõ. cond 9.2/10 KT 46 x 29 x 20\nGiá: 2.300.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1682570,"Giá bán":2300000},
+      {"Mã":"LC-0609-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":952283},
+      {"Mã":"LC-2969-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":704135},
+      {"Mã":"LC-2039-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1297638},
+      {"Mã":"LC-8777-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1500728},
+      {"Mã":"LC-1155-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":934760},
+      {"Mã":"LC-4321-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1281121},
+      {"Mã":"LC-7181-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":957025},
+      {"Mã":"LC-6296-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":954990},
+      {"Mã":"LC-2607-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":2016854},
+      {"Mã":"LC-8655-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1113513}
     ]
   }
 }
