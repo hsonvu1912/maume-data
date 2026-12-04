@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "04/12/2026 14:13",
+  "lastUpdated": "04/12/2026 16:43",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -910,7 +910,8 @@
     ],
     "SALE_MauMe_2026-12": [
       {"Mã":"MOÔ17112601","Ngày bán":"01/12/2026","Sản phẩm":"Moma Starry Night","Giá nhập":281490,"Giá bán":970000,"Lãi":688510},
-      {"Mã":"THBỘ11102600","Ngày bán":"02/12/2026","Sản phẩm":"The Simpsons Playing Cards","Giá nhập":511184,"Giá bán":650000,"Lãi":138816}
+      {"Mã":"THBỘ11102600","Ngày bán":"02/12/2026","Sản phẩm":"The Simpsons Playing Cards","Giá nhập":511184,"Giá bán":650000,"Lãi":138816},
+      {"Mã":"SULỌ210100","Ngày bán":"04/12/2026","Sản phẩm":"Suck UK Wind-Up Robot Salt & Pepper Shakers","Giá nhập":432546,"Giá bán":540000,"Lãi":107454}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
