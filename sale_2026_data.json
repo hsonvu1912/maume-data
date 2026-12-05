@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "06/12/2026 06:13",
+  "lastUpdated": "06/12/2026 06:43",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -914,7 +914,17 @@
       {"Mã":"SULỌ210100","Ngày bán":"04/12/2026","Sản phẩm":"Suck UK Wind-Up Robot Salt & Pepper Shakers","Giá nhập":432546,"Giá bán":540000,"Lãi":107454},
       {"Mã":"IKBÀ12112600","Ngày bán":"06/12/2026","Sản phẩm":"Ikea BRÄDA","Giá nhập":155960,"Giá bán":220000,"Lãi":64040},
       {"Mã":"HACỐ04112600","Ngày bán":"06/12/2026","Sản phẩm":"Hare no hi Neco Ashi Mug","Giá nhập":111760,"Giá bán":150000,"Lãi":38240},
-      {"Mã":"JOĐĨ25112600","Ngày bán":"06/12/2026","Sản phẩm":"John Derian x Target Hungry Chickens","Giá nhập":291434,"Giá bán":500000,"Lãi":208566}
+      {"Mã":"JOĐĨ25112600","Ngày bán":"06/12/2026","Sản phẩm":"John Derian x Target Hungry Chickens","Giá nhập":291434,"Giá bán":500000,"Lãi":208566},
+      {"Mã":"WMĐỒ01122600","Ngày bán":"06/12/2026","Sản phẩm":"Wmf Kurzzeitmesser","Giá nhập":231971,"Giá bán":350000,"Lãi":118029},
+      {"Mã":"BABỘ01122601","Ngày bán":"06/12/2026","Sản phẩm":"Balvi Anchois Snack Fork","Giá nhập":506553,"Giá bán":670000,"Lãi":163447},
+      {"Mã":"BABỘ01122600","Ngày bán":"06/12/2026","Sản phẩm":"Balvi Crevettes Snack Fork","Giá nhập":486510,"Giá bán":670000,"Lãi":183490},
+      {"Mã":"PHGẠ25112600","Ngày bán":"06/12/2026","Sản phẩm":"Philippi Cloud Ashtray","Giá nhập":214200,"Giá bán":450000,"Lãi":235800},
+      {"Mã":"SICỐ12112600","Ngày bán":"06/12/2026","Sản phẩm":"Silver Buffalo x Adult swim Rick & Morty Pickle Rick Molded Short Glass","Giá nhập":201494,"Giá bán":320000,"Lãi":118506},
+      {"Mã":"WOBÁ25112600","Ngày bán":"06/12/2026","Sản phẩm":"World Market Red Crab Hand Painted Figural Serving Bowl","Giá nhập":160930,"Giá bán":350000,"Lãi":189070},
+      {"Mã":"SETH17112600","Ngày bán":"06/12/2026","Sản phẩm":"Seletti x Toiletpaper Mat Shit","Giá nhập":289440,"Giá bán":1000000,"Lãi":710560},
+      {"Mã":"PABÁ01122600","Ngày bán":"06/12/2026","Sản phẩm":"Paladone Super Mario Set of 3 Snack Bowls","Giá nhập":508750,"Giá bán":650000,"Lãi":141250},
+      {"Mã":"JNBỘ12112600","Ngày bán":"06/12/2026","Sản phẩm":"Jnbyhome Pour-over Coffee Set","Giá nhập":473325,"Giá bán":800000,"Lãi":326675},
+      {"Mã":"SOĐÈ25112600","Ngày bán":"06/12/2026","Sản phẩm":"Sowden Portable Lamp LP1 max","Giá nhập":571140,"Giá bán":2100000,"Lãi":1528860}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
