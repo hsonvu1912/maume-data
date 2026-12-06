@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "05/12/2026 17:35",
+  "lastUpdated": "06/12/2026 16:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1359,10 +1359,10 @@
       {"Mã":"CH-07-251126","Ngày về":"25/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":3191140,"Giá bán":4900000},
       {"Mã":"LC-4269-251126","Ngày về":"25/11/2026","Sản phẩm":"LC-4269-251126\nkaki dòng neo size L bản đời mới 2 ngăn phụ, tổng quan cond đẹp, bề mặt vải có các vết xây xước nhẹ chủ yếu ở đáy (ko làm thủng vải) chất lượng dòng neo siêu dày nên những vết sờn này ko ảnh hưởng việc sử dụng đâu ạ. con 8.9/10 KT 46 x 30 x 19\nGiá: 1.500.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1134320,"Giá bán":1500000},
       {"Mã":"CH-01-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1642600,"Giá bán":1900000},
-      {"Mã":"CH-02-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":3600000},
-      {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2118840,"Giá bán":3600000},
-      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":2700000},
-      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2521950,"Giá bán":3700000},
+      {"Mã":"CH-02-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":3600000},
+      {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2118840,"Giá bán":3600000},
+      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":2700000},
+      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2521950,"Giá bán":3700000},
       {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Sản phẩm":"LC-0938-261126\nnâu choco dòng neo size M cond đẹp, cứng cáp, ít dấu vết qua sử dụng ko đáng kể cond 9.2/10 KT 37 x 25 x 14 vừa laptop 13\nGiá: 2.000.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1326840,"Giá bán":2000000}
     ],
     "Tháng 12": [
@@ -1375,10 +1375,10 @@
       {"Mã":"LC-7957-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-7957-011226\nmini pouch paper tổng quan có dấu vết qua sử dụng, bên hông có dính vết mực nhỏ. cond 9/10. có dây chéo nhưng bị nứt nên em coi như tặng chứ ko tính vào giá bán. KT 19 x 11 x 6\nGiá: 1.600.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":1281584,"Giá bán":1600000},
       {"Mã":"LC-1845-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-1845-011226\nebony size L cond siêu siêu đẹp chủ yếu qua lưu trữ thôi 9.9/10 KT 46 x 30 x 19\nGiá: 2.200.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":985644,"Giá bán":2200000},
       {"Mã":"LC-7896-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-7896-011226\nđen dòng neo size L bản đời mới 2 ngăn phụ cond đẹp dày dặn cứng cáp, bề mặt có 1 vài vết xây xát vải rất rất nhẹ màu đen khó thấy. cond 9/10 KT 46 x 29 x 20\nGiá: 1.950.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"UK","Thành tiền":1531351,"Giá bán":1950000},
-      {"Mã":"CH-01-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1507890,"Giá bán":2000000},
-      {"Mã":"CH-02-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2091100,"Giá bán":3000000},
+      {"Mã":"CH-01-011226","Ngày về":"01/12/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1507890,"Giá bán":2000000},
+      {"Mã":"CH-02-011226","Ngày về":"01/12/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2091100,"Giá bán":3000000},
       {"Mã":"CH-03-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1599200},
-      {"Mã":"CH-04-011226","Ngày về":"01/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1603170,"Giá bán":1900000},
+      {"Mã":"CH-04-011226","Ngày về":"01/12/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1603170,"Giá bán":1900000},
       {"Mã":"LC-2967-011226","Ngày về":"01/12/2026","Sản phẩm":"LC-2967-011226\npastel pink dòng club size L cond đẹp cứng cáp, ít qua sử dụng, bề mặt có 1 vài vết bẩn nhỏ xíu xiu nhìn ngoài ko rõ. cond 9.2/10 KT 46 x 29 x 20\nGiá: 2.300.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1682570,"Giá bán":2300000},
       {"Mã":"LC-0609-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":952283},
       {"Mã":"LC-2969-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":704135},
