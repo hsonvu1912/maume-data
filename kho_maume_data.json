@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "06/12/2026 06:55",
+  "lastUpdated": "07/12/2026 18:25",
   "source": "Kho MauMe (Kho maume)",
   "description": "Hàng tồn kho MauMe - đầy đủ trạng thái (Còn hàng/Hết hàng/Hỏng...). Xem field 'Tình trạng' để phân biệt. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Mã là SKU cross-ref với sale.",
   "data": {
@@ -1979,7 +1979,7 @@
       {"Mã":"SOĐÈ25112600","Ngày về":"25/11/2026","Sản phẩm":"Sowden Portable Lamp LP1 max\n\nChất liệu: Kim loại, nhựa\n\nPhân Loại: Đèn bàn\n\nTình trạng: Như ảnh, còn hộp\nSạc Type C\n\nKích thước: d130 x 240mm\n\nGiá: 2.100.000","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Thành tiền":571140,"Giá bán":2100000},
       {"Mã":"PHGẠ25112600","Ngày về":"25/11/2026","Sản phẩm":"Philippi Cloud Ashtray\n\nChất liệu: Thép không gỉ\n\nPhân Loại: Gạt tàn\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 125mm\n\nGiá: 450.000","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Thành tiền":214200,"Giá bán":450000},
       {"Mã":"WELY25112600","Ngày về":"25/11/2026","Sản phẩm":"Wedgwood Vera Wang\n\nChất liệu: Thủy tinh\n\nPhân Loại: Ly\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 60 x 270mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":307010},
-      {"Mã":"SMGẤ25112600","Ngày về":"25/11/2026","Sản phẩm":"Smiley x Chinatown Market Smiley Sherpa Basketball\n\nChất liệu: Vải\n\nPhân Loại: Gấu bông\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 240 x 270mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":409350}
+      {"Mã":"SMGẤ25112600","Ngày về":"25/11/2026","Sản phẩm":"Smiley x Chinatown Market Smiley Sherpa Basketball\n\nChất liệu: Vải\n\nPhân Loại: Gấu bông\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 240 x 270mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":219030}
     ],
     "Tháng 12/2026": [
       {"Mã":"BABỘ01122600","Ngày về":"01/12/2026","Sản phẩm":"Balvi Crevettes Snack Fork\n\nChất liệu: Inox\n\nPhân Loại: Bộ dụng cụ ăn uống\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 22 x 80mm\n\nGiá: 670.000","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Thành tiền":486510,"Giá bán":670000},
@@ -1991,7 +1991,9 @@
       {"Mã":"IKMÓ01122601","Ngày về":"01/12/2026","Sản phẩm":"Ikea Frän Wall Hooks\n\nChất liệu: Kim loại\n\nPhân Loại: Móc treo gắn tường\n\nTình trạng: Như ảnh \n\nKích thước: 201 x 180 x 160mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
       {"Mã":"IKMÓ01122602","Ngày về":"01/12/2026","Sản phẩm":"Ikea Frän Wall Hooks\n\nChất liệu: Kim loại\n\nPhân Loại: Móc treo gắn tường\n\nTình trạng: Như ảnh \n\nKích thước: 202 x 180 x 160mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
       {"Mã":"IKMÓ01122603","Ngày về":"01/12/2026","Sản phẩm":"Ikea Frän Wall Hooks\n\nChất liệu: Kim loại\n\nPhân Loại: Móc treo gắn tường\n\nTình trạng: Như ảnh \n\nKích thước: 203 x 180 x 160mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":150975},
-      {"Mã":"01122600","Ngày về":"01/12/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
+      {"Mã":"SMGẤ07122600","Ngày về":"07/12/2026","Sản phẩm":"Smiley x Chinatown Market Smiley Sherpa Basketball\n\nChất liệu: Vải\n\nPhân Loại: Gấu bông\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 240 x 270mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":219030},
+      {"Mã":"TH07122600","Ngày về":"07/12/2026","Sản phẩm":"Third Drawer Down Curious Foot-Shaped Pedestal\n\nChất liệu: Ceramic\n\nPhân Loại: \n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 235 x 90mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":224020},
+      {"Mã":"MUĐỒ07122600","Ngày về":"07/12/2026","Sản phẩm":"Musée Matisse Nu Bleu IV Puzzle\n\nChất liệu: Giấy\n\nPhân Loại: Đồ chơi\n\nTình trạng: Như ảnh, còn hộp\n\nKích thước: 100 x 140mm\n99 mảnh\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":82590},
       {"Mã":"23022600","Ngày về":"23/02/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
       {"Mã":"23022600","Ngày về":"23/02/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
       {"Mã":"23022600","Ngày về":"23/02/2026","Sản phẩm":"Chất liệu: \n\nPhân Loại: \n\nTình trạng: \n\nKích thước: \n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng"},
