@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "07/12/2026 15:04",
+  "lastUpdated": "07/12/2026 18:34",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1398,7 +1398,14 @@
       {"Mã":"LC-5419-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1284581},
       {"Mã":"LC-0644-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":772191},
       {"Mã":"LC-7852-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":954133},
-      {"Mã":"LC-9960-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"VN","Thành tiền":1200001}
+      {"Mã":"LC-9960-031226","Ngày về":"03/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"VN","Thành tiền":1200001},
+      {"Mã":"LC-5842-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1625470},
+      {"Mã":"LC-2940-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1291880},
+      {"Mã":"CH-01-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2127510},
+      {"Mã":"CH-02-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2407520},
+      {"Mã":"CH-03-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1923145},
+      {"Mã":"CH-04-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1716670},
+      {"Mã":"CH-05-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2797360}
     ]
   }
 }
