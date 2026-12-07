@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "07/12/2026 14:34",
+  "lastUpdated": "07/12/2026 15:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1358,11 +1358,11 @@
       {"Mã":"CH-06-251126","Ngày về":"25/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2199890,"Giá bán":3700000},
       {"Mã":"CH-07-251126","Ngày về":"25/11/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":3191140,"Giá bán":4900000},
       {"Mã":"LC-4269-251126","Ngày về":"25/11/2026","Sản phẩm":"LC-4269-251126\nkaki dòng neo size L bản đời mới 2 ngăn phụ, tổng quan cond đẹp, bề mặt vải có các vết xây xước nhẹ chủ yếu ở đáy (ko làm thủng vải) chất lượng dòng neo siêu dày nên những vết sờn này ko ảnh hưởng việc sử dụng đâu ạ. con 8.9/10 KT 46 x 30 x 19\nGiá: 1.500.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1134320,"Giá bán":1500000},
-      {"Mã":"CH-01-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1642600,"Giá bán":1900000},
-      {"Mã":"CH-02-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":3600000},
-      {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2118840,"Giá bán":3600000},
-      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":2700000},
-      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2521950,"Giá bán":3700000},
+      {"Mã":"CH-01-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1642600,"Giá bán":1900000},
+      {"Mã":"CH-02-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":3600000},
+      {"Mã":"CH-03-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2118840,"Giá bán":3600000},
+      {"Mã":"CH-04-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2004000,"Giá bán":2700000},
+      {"Mã":"CH-05-261126","Ngày về":"26/11/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2521950,"Giá bán":3700000},
       {"Mã":"LC-0938-261126","Ngày về":"26/11/2026","Sản phẩm":"LC-0938-261126\nnâu choco dòng neo size M cond đẹp, cứng cáp, ít dấu vết qua sử dụng ko đáng kể cond 9.2/10 KT 37 x 25 x 14 vừa laptop 13\nGiá: 2.000.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1326840,"Giá bán":2000000}
     ],
     "Tháng 12": [
