@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "07/12/2026 14:43",
+  "lastUpdated": "08/12/2026 14:13",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -924,7 +924,8 @@
       {"Mã":"SETH17112600","Ngày bán":"06/12/2026","Sản phẩm":"Seletti x Toiletpaper Mat Shit","Giá nhập":289440,"Giá bán":1000000,"Lãi":710560},
       {"Mã":"PABÁ01122600","Ngày bán":"06/12/2026","Sản phẩm":"Paladone Super Mario Set of 3 Snack Bowls","Giá nhập":508750,"Giá bán":650000,"Lãi":141250},
       {"Mã":"JNBỘ12112600","Ngày bán":"06/12/2026","Sản phẩm":"Jnbyhome Pour-over Coffee Set","Giá nhập":473325,"Giá bán":800000,"Lãi":326675},
-      {"Mã":"SOĐÈ25112600","Ngày bán":"06/12/2026","Sản phẩm":"Sowden Portable Lamp LP1 max","Giá nhập":571140,"Giá bán":2100000,"Lãi":1528860}
+      {"Mã":"SOĐÈ25112600","Ngày bán":"06/12/2026","Sản phẩm":"Sowden Portable Lamp LP1 max","Giá nhập":571140,"Giá bán":2100000,"Lãi":1528860},
+      {"Mã":"HAĐÈ09042600","Ngày bán":"08/12/2026","Sản phẩm":"Hay PC Portable Lamp","Giá nhập":1096739,"Giá bán":1600000,"Lãi":503261}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
