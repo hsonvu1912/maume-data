@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "09/12/2026 13:43",
+  "lastUpdated": "09/12/2026 14:13",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -925,7 +925,8 @@
       {"Mã":"PABÁ01122600","Ngày bán":"06/12/2026","Sản phẩm":"Paladone Super Mario Set of 3 Snack Bowls","Giá nhập":508750,"Giá bán":650000,"Lãi":141250},
       {"Mã":"JNBỘ12112600","Ngày bán":"06/12/2026","Sản phẩm":"Jnbyhome Pour-over Coffee Set","Giá nhập":473325,"Giá bán":800000,"Lãi":326675},
       {"Mã":"SOĐÈ25112600","Ngày bán":"06/12/2026","Sản phẩm":"Sowden Portable Lamp LP1 max","Giá nhập":571140,"Giá bán":2100000,"Lãi":1528860},
-      {"Mã":"HAĐÈ09042600","Ngày bán":"08/12/2026","Sản phẩm":"Hay PC Portable Lamp","Giá nhập":1096739,"Giá bán":1600000,"Lãi":503261}
+      {"Mã":"HAĐÈ09042600","Ngày bán":"08/12/2026","Sản phẩm":"Hay PC Portable Lamp","Giá nhập":1096739,"Giá bán":1600000,"Lãi":503261},
+      {"Mã":"NICỐ25112600","Ngày bán":"09/12/2026","Sản phẩm":"Nissin Cup Noodle","Giá nhập":286000,"Giá bán":350000,"Lãi":64000}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
@@ -2204,7 +2205,8 @@
       {"Mã":"LC-0644-031226","Ngày bán":"09/12/2026","Sản phẩm":"LC-0644-031226","Giá nhập":772191,"Giá bán":900000,"Lãi":127809},
       {"Mã":"LC-7896-011226","Ngày bán":"09/12/2026","Sản phẩm":"LC-7896-011226","Giá nhập":1531351,"Giá bán":1950000,"Lãi":418649},
       {"Mã":"LC-2940-071226","Ngày bán":"09/12/2026","Sản phẩm":"LC-2940-071226","Giá nhập":1291880,"Giá bán":850000,"Lãi":-441880},
-      {"Mã":"LC-2039-031226","Ngày bán":"09/12/2026","Sản phẩm":"LC-2039-031226","Giá nhập":1297638,"Giá bán":1850000,"Lãi":552362}
+      {"Mã":"LC-2039-031226","Ngày bán":"09/12/2026","Sản phẩm":"LC-2039-031226","Giá nhập":1297638,"Giá bán":1850000,"Lãi":552362},
+      {"Mã":"LC-2969-031226","Ngày bán":"09/12/2026","Sản phẩm":"LC-2969-031226","Giá nhập":704135,"Giá bán":1800000,"Lãi":1095865}
     ]
   }
 }
