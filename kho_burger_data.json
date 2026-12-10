@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "10/12/2026 16:05",
+  "lastUpdated": "10/12/2026 20:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1401,7 +1401,7 @@
       {"Mã":"LC-9960-031226","Ngày về":"03/12/2026","Sản phẩm":"LC-9960-031226\nmini pouch màu mocha dòng green, có đủ dây chéo, lót, mua về chỉ việc xài hén.\nGiá: 2.100.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"VN","Thành tiền":1200001,"Giá bán":2100000},
       {"Mã":"LC-5842-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1625470},
       {"Mã":"LC-2940-071226","Ngày về":"07/12/2026","Sản phẩm":"LC-2940-071226\nnot sure lg, balo navy cond like new, chủ yếu lưu trữ ngoại hình logo chi tiết sắc nét khớp auth. KT 20 x 30 x 10 vừa laptop 13\nGiá: 850.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1291880,"Giá bán":850000},
-      {"Mã":"CH-01-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2127510},
+      {"Mã":"CH-01-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2127510,"Giá bán":3800000},
       {"Mã":"CH-02-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2407520},
       {"Mã":"CH-03-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1923145,"Giá bán":2700000},
       {"Mã":"CH-04-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1716670,"Giá bán":2300000},
