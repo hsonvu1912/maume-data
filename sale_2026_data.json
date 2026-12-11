@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "11/12/2026 20:13",
+  "lastUpdated": "11/12/2026 21:13",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -927,7 +927,8 @@
       {"Mã":"SOĐÈ25112600","Ngày bán":"06/12/2026","Sản phẩm":"Sowden Portable Lamp LP1 max","Giá nhập":571140,"Giá bán":2100000,"Lãi":1528860},
       {"Mã":"HAĐÈ09042600","Ngày bán":"08/12/2026","Sản phẩm":"Hay PC Portable Lamp","Giá nhập":1096739,"Giá bán":1600000,"Lãi":503261},
       {"Mã":"NICỐ25112600","Ngày bán":"09/12/2026","Sản phẩm":"Nissin Cup Noodle","Giá nhập":286000,"Giá bán":350000,"Lãi":64000},
-      {"Mã":"BECỜ10112600","Ngày bán":"10/12/2026","Sản phẩm":"belaDesign Chinese Chess","Giá nhập":992150,"Giá bán":1900000,"Lãi":907850}
+      {"Mã":"BECỜ10112600","Ngày bán":"10/12/2026","Sản phẩm":"belaDesign Chinese Chess","Giá nhập":992150,"Giá bán":1900000,"Lãi":907850},
+      {"Mã":"WAĐỒ05112600","Ngày bán":"11/12/2026","Sản phẩm":"Wagyoyo Dog Pendulum Clock","Giá nhập":253165,"Giá bán":260000,"Lãi":6835}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
