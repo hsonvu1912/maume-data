@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "12/12/2026 15:34",
+  "lastUpdated": "12/12/2026 16:34",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1406,7 +1406,7 @@
       {"Mã":"CH-03-071226","Ngày về":"07/12/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1923145,"Giá bán":2700000},
       {"Mã":"CH-04-071226","Ngày về":"07/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1716670,"Giá bán":2300000},
       {"Mã":"CH-05-071226","Ngày về":"07/12/2026","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Đã đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2797360,"Giá bán":3500000},
-      {"Mã":"LC-0050-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"VN"}
+      {"Mã":"LC-0050-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"VN","Thành tiền":1360000,"Giá bán":1600000}
     ]
   }
 }
