@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "12/12/2026 21:43",
+  "lastUpdated": "13/12/2026 11:43",
   "source": "SALE 2026",
   "description": "Dữ liệu bán hàng 2026 (MauMe + Burger). Mã là SKU cross-ref với kho.",
   "data": {
@@ -929,7 +929,9 @@
       {"Mã":"NICỐ25112600","Ngày bán":"09/12/2026","Sản phẩm":"Nissin Cup Noodle","Giá nhập":286000,"Giá bán":350000,"Lãi":64000},
       {"Mã":"BECỜ10112600","Ngày bán":"10/12/2026","Sản phẩm":"belaDesign Chinese Chess","Giá nhập":992150,"Giá bán":1900000,"Lãi":907850},
       {"Mã":"WAĐỒ05112600","Ngày bán":"11/12/2026","Sản phẩm":"Wagyoyo Dog Pendulum Clock","Giá nhập":253165,"Giá bán":260000,"Lãi":6835},
-      {"Mã":"SMGẤ25112600","Ngày bán":"12/12/2026","Sản phẩm":"Smiley x Chinatown Market Smiley Sherpa Basketball","Giá nhập":219030,"Giá bán":470000,"Lãi":250970}
+      {"Mã":"SMGẤ25112600","Ngày bán":"12/12/2026","Sản phẩm":"Smiley x Chinatown Market Smiley Sherpa Basketball","Giá nhập":219030,"Giá bán":470000,"Lãi":250970},
+      {"Mã":"MUĐỒ07122600","Ngày bán":"13/12/2026","Sản phẩm":"Musée Matisse Nu Bleu IV Puzzle","Giá nhập":82590,"Giá bán":150000,"Lãi":67410},
+      {"Mã":"WELY25112600","Ngày bán":"13/12/2026","Sản phẩm":"Wedgwood Vera Wang","Giá nhập":307010,"Giá bán":750000,"Lãi":442990}
     ],
     "SALE_Burger_2026-02": [
       {"Mã":"CH-1101-02","Ngày bán":"02/02/2026","Sản phẩm":"C tote bag vải canvas họa tiết xe ngựa","Giá nhập":779781,"Giá bán":950000,"Lãi":170219},
