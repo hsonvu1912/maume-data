@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "15/12/2026 13:04",
+  "lastUpdated": "15/12/2026 14:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1419,7 +1419,18 @@
       {"Mã":"CH-09-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2617660},
       {"Mã":"CH-10-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2644748},
       {"Mã":"CH-11-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2401785},
-      {"Mã":"CH-12-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2212980}
+      {"Mã":"CH-12-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2212980},
+      {"Mã":"LC-8258-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1270798},
+      {"Mã":"LC-8789-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1295418},
+      {"Mã":"LC-6051-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1092167},
+      {"Mã":"LC-6248-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1322374},
+      {"Mã":"LC-8272-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1108900},
+      {"Mã":"LC-8871-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":580319},
+      {"Mã":"LC-0739-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":606254},
+      {"Mã":"LC-2130-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":784548},
+      {"Mã":"LC-7176-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1320186},
+      {"Mã":"LC-3010-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":936422},
+      {"Mã":"LC-9906-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1853696}
     ]
   }
 }
