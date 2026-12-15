@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "15/12/2026 12:34",
+  "lastUpdated": "15/12/2026 13:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1416,10 +1416,10 @@
       {"Mã":"CH-06-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1523110},
       {"Mã":"CH-07-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2652696},
       {"Mã":"CH-08-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2023400},
-      {"Mã":"CH-09-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":28710},
-      {"Mã":"CH-10-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ"},
-      {"Mã":"CH-11-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ"},
-      {"Mã":"CH-12-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ"}
+      {"Mã":"CH-09-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2617660},
+      {"Mã":"CH-10-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2644748},
+      {"Mã":"CH-11-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2401785},
+      {"Mã":"CH-12-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2212980}
     ]
   }
 }
