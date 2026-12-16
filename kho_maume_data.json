@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "16/12/2026 10:25",
+  "lastUpdated": "16/12/2026 10:55",
   "source": "Kho MauMe (Kho maume)",
   "description": "Hàng tồn kho MauMe - đầy đủ trạng thái (Còn hàng/Hết hàng/Hỏng...). Xem field 'Tình trạng' để phân biệt. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Mã là SKU cross-ref với sale.",
   "data": {
@@ -1997,7 +1997,7 @@
       {"Mã":"SEBÌ12122600","Ngày về":"12/12/2026","Sản phẩm":"Seletti x Smiley Porcelain OX Vase Smiley Æ \n\nChất liệu: Sứ\n\nPhân Loại: Bình Hoa\n\nTình trạng: Như ảnh\n\nKích thước: 200 x 200 x 50mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":294795},
       {"Mã":"HECỐ12122600","Ngày về":"12/12/2026","Sản phẩm":"Henri Matisse Nu Bleu II Cup\n\nChất liệu: Inox\n\nPhân Loại: Cốc\n\nTình trạng: Như ảnh\n\nKích thước: 80 x 80mm\n350ml\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":69315},
       {"Mã":"JOHỘ12122600","Ngày về":"12/12/2026","Sản phẩm":"Joie Garlic Storage Pod\n\nChất liệu: Gốm\n\nPhân Loại: Hộp \n\nTình trạng: Như ảnh\n\nKích thước: 80 x 80 x 90mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":160430},
-      {"Mã":"PEKH12122600","Ngày về":"12/12/2026","Sản phẩm":"Peleg Design Jumbo\n\nChất liệu: Nhựa\n\nPhân Loại: Khay\n\nTình trạng: Như ảnh\n\nKích thước: 117 x 160mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":92160},
+      {"Mã":"PEKH12122600","Ngày về":"12/12/2026","Sản phẩm":"Peleg Design Jumbo\n\nChất liệu: Nhựa\n\nPhân Loại: Khay cắm bút\n\nTình trạng: Như ảnh\n\nKích thước: 117 x 160mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":92160},
       {"Mã":"CAKH12122600","Ngày về":"12/12/2026","Sản phẩm":"Cartexpo Les Coquelicots by Claude Monet\n\nChất liệu: Kim loại\n\nPhân Loại: Khay\n\nTình trạng: Như ảnh\n\nKích thước: 140 x 210mm\n\nGiá: 0","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Thành tiền":183229}
     ]
   }
