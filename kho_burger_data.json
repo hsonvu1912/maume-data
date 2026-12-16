@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "16/12/2026 19:04",
+  "lastUpdated": "16/12/2026 20:34",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1418,8 +1418,8 @@
       {"Mã":"CH-08-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2023400},
       {"Mã":"CH-09-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-09-121226\nc tabby size 26 màu nâu\ncond đẹp chủ yếu qua lưu trữ, ít qua sử dụng, cond 9.5/10\n26 x 13 x 7\nGiá: 3.900.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2617660,"Giá bán":3900000},
       {"Mã":"CH-10-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-10-121226\nc Idol size 23 màu nâu\ncond đẹp ít qua sử dụng 9.8/10 dây đeo vai đeo chéo đủ cả\n23 x 9 x 6 có vừa đt\nGiá: 4.200.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2644748,"Giá bán":4200000},
-      {"Mã":"CH-11-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-11-121226\nc tabby đen size 26\ncond chủ yếu qua lưu trữ ko thấy vết sử dụng 9.9/10\n26 x 13 x 7\nGiá: 4.800.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2401785,"Giá bán":4800000},
-      {"Mã":"CH-12-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-12-121226\nc tabby size 20 màu đen kim loại bạc\ntúi siêu đẹp qua sử dụng nhẹ thôi cond 9.3/10\n20 x 10 x 5 có vừa đt\nGiá: 3.700.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2212980,"Giá bán":3700000},
+      {"Mã":"CH-11-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-11-121226\nc tabby đen size 26\ncond chủ yếu qua lưu trữ ko thấy vết sử dụng 9.9/10\n26 x 13 x 7\nGiá: 4.700.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2401785,"Giá bán":4700000},
+      {"Mã":"CH-12-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-12-121226\nc tabby size 20 màu đen kim loại bạc\ntúi siêu đẹp qua sử dụng nhẹ thôi cond 9.3/10\n20 x 10 x 5 có vừa đt\nGiá: 3.900.000đ","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2212980,"Giá bán":3900000},
       {"Mã":"LC-8258-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1306693},
       {"Mã":"LC-8789-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1331308},
       {"Mã":"LC-6051-151226","Ngày về":"15/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"UK","Thành tiền":1122703},
