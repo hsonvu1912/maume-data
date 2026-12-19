@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "17/12/2026 16:34",
+  "lastUpdated": "19/12/2026 13:04",
   "source": "Kho Burger",
   "description": "Kho Burger - full status. Field 'Tinh trang' = stock status. Field 'Trạng thái đăng bài' = Đã đăng/Chưa đăng. Field 'Đơn vị vận chuyển' = đơn vị ship (TQ/HQ/LQT/MNK). 'Ma' = SKU cross-ref with sale.",
   "data": {
@@ -1414,8 +1414,8 @@
       {"Mã":"CH-04-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-04-121226\nc tabby 26 màu trắng kem\ntúi chủ yếu qua lưu trữ chứ ko qua sdung nhiều đâu ạ (mn xem phần kim loại vẫn sáng là hiểu). ngăn nhỏ bị áp màu từ lớp lót da lộn, và 1 chút ở dưới nắp. có thể mang đi làm sạch cho bớt áp màu còn nếu ko thì dùng bthg ko sao nhìn ngoài ko ảnh hưởng. để dá mềm cho các chị iu đi spa nếu cảm thấy cần. cond 8.9/10 \nKT 26 x 13 x 7\nGiá: 2.700.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1824250,"Giá bán":2700000},
       {"Mã":"CH-05-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-05-121226\nc Kay bản denim size 20\ntúi phom hộp cond đẹp ít qua sử dụng, charm da charm thẻ còn nguyên. cond 9/10\n20 x 13 x 9.5 vừa đt\nGiá: 2.900.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2374697,"Giá bán":2900000},
       {"Mã":"LC-9395-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":1523110},
-      {"Mã":"CH-07-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2652696},
-      {"Mã":"CH-08-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2023400},
+      {"Mã":"CH-07-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2652696,"Giá bán":3300000},
+      {"Mã":"CH-08-121226","Ngày về":"12/12/2026","Tình trạng":"Còn hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2023400,"Giá bán":3900000},
       {"Mã":"CH-09-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-09-121226\nc tabby size 26 màu nâu\ncond đẹp chủ yếu qua lưu trữ, ít qua sử dụng, cond 9.5/10\n26 x 13 x 7\nGiá: 3.900.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2617660,"Giá bán":3900000},
       {"Mã":"CH-10-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-10-121226\nc Idol size 23 màu nâu\ncond đẹp ít qua sử dụng 9.8/10 dây đeo vai đeo chéo đủ cả\n23 x 9 x 6 có vừa đt\nGiá: 4.200.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2644748,"Giá bán":4200000},
       {"Mã":"CH-11-121226","Ngày về":"12/12/2026","Sản phẩm":"CH-11-121226\nc tabby đen size 26\ncond chủ yếu qua lưu trữ ko thấy vết sử dụng 9.9/10\n26 x 13 x 7\nGiá: 4.700.000đ","Tình trạng":"Hết hàng","Trạng thái đăng bài":"Chưa đăng","Đơn vị vận chuyển":"TQ","Thành tiền":2401785,"Giá bán":4700000},
